@@ -1,5 +1,5 @@
 {
-  "name": "salesinno/license-guard",
+  "name": "innovination/license-guard",
   "description": "Domain-bound license activation and enforcement for Laravel applications.",
   "type": "library",
   "license": "proprietary",
