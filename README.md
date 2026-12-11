@@ -17,7 +17,7 @@ Add the public repository to the consuming app's `composer.json`:
 Then install the package:
 
 ```sh
-composer require salesinno/license-guard:dev-main
+composer require innovination/license-guard:^1.0
 php artisan migrate
 ```
 
