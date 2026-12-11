@@ -2,14 +2,14 @@
 
 Reusable Laravel package for domain-bound license activation. The key is entered in a browser activation screen; the package validates it with the configured license API and stores an encrypted activation in the app database.
 
-## Install from a private GitHub repository
+## Install from GitHub
 
-Add the repository to the consuming app's `composer.json` (replace the URL with the private package repo):
+Add the public repository to the consuming app's `composer.json`:
 
 ```json
 {
   "repositories": [
-    { "type": "vcs", "url": "git@github.com:Innovination/license-management.git" }
+    { "type": "vcs", "url": "https://github.com/Innovination/license-management.git" }
   ]
 }
 ```
@@ -41,5 +41,5 @@ The validation endpoint must accept JSON `{ "license_key": "...", "domain": "...
 
 - The key is requested in the package's activation UI, not as a Composer install argument. Composer installs code; the app activates when first opened.
 - `composer install` restores packages listed in `composer.lock`. Deleting the dependency from `composer.json` and updating the lock file removes it.
-- A private Composer repository controls who can download source. It does not hide source already installed in `vendor`; a server owner can still edit or remove PHP files. Stronger tamper resistance requires encoded distribution or keeping enforcement-critical logic on the license server.
+- This repository is public, so its source is available to anyone. License activation does not prevent a server owner from editing or removing installed PHP files. Stronger tamper resistance requires encoded distribution or keeping enforcement-critical logic on the license server.
 - Local and testing environments are allowed by default for development. Set `LICENSE_ALLOW_LOCAL=false` to enforce activation there too.
