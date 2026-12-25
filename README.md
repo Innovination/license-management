@@ -21,6 +21,8 @@ composer require innovination/license-guard:^1.0
 php artisan migrate
 ```
 
+The package supports Laravel 11, 12, and 13.
+
 Laravel package discovery registers the provider. It adds license enforcement to the `web` and `api` middleware groups and exposes the activation page at `/license/activate` by default. The activation route is exempt from the check so the user can submit a key.
 
 Set these values in the consuming application's `.env`:
